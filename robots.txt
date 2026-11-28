@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cafe-con-pan-nanchital.pages.dev/sitemap.xml

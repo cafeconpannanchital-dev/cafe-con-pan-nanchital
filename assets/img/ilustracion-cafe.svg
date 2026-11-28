@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-label="Ilustración de una taza de café con vapor">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0DEDC"/>
+      <stop offset="1" stop-color="#E6C5C1"/>
+    </linearGradient>
+    <linearGradient id="cafe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A5A44"/>
+      <stop offset="1" stop-color="#5C3A2E"/>
+    </linearGradient>
+    <linearGradient id="taza" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F6EFEA"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="210" cy="210" r="200" fill="url(#fondo)"/>
+  <circle cx="210" cy="210" r="172" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="2" stroke-dasharray="4 10"/>
+
+  <!-- Vapor -->
+  <g fill="none" stroke="#B9736F" stroke-width="4" stroke-linecap="round" opacity=".7">
+    <path d="M170 128c-10-14 8-26-2-42" class="vapor v1"/>
+    <path d="M210 118c-10-16 10-28-2-46" class="vapor v2"/>
+    <path d="M250 128c-10-14 8-26-2-42" class="vapor v3"/>
+  </g>
+
+  <!-- Plato -->
+  <ellipse cx="210" cy="312" rx="130" ry="26" fill="#D9A9A5" opacity=".55"/>
+  <ellipse cx="210" cy="306" rx="118" ry="22" fill="url(#taza)" stroke="#CC928E" stroke-width="2"/>
+
+  <!-- Asa -->
+  <path d="M292 182c30-2 50 18 50 44s-20 46-50 44" fill="none" stroke="#CC928E" stroke-width="16" stroke-linecap="round"/>
+  <path d="M292 182c30-2 50 18 50 44s-20 46-50 44" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Cuerpo de la taza -->
+  <path d="M120 170h180v70c0 46-36 70-90 70s-90-24-90-70z" fill="url(#taza)" stroke="#CC928E" stroke-width="2.5"/>
+  <!-- Franja rosa -->
+  <path d="M124 226h172" stroke="#E6C5C1" stroke-width="10"/>
+  <path d="M124 240h172" stroke="#E6C5C1" stroke-width="3" opacity=".7"/>
+  <!-- Borde / café -->
+  <ellipse cx="210" cy="170" rx="90" ry="18" fill="#FFFFFF" stroke="#CC928E" stroke-width="2.5"/>
+  <ellipse cx="210" cy="171" rx="78" ry="13" fill="url(#cafe)"/>
+  <!-- Espuma / corazón latte -->
+  <path d="M210 180c-6-7-16-4-16 3 0 5 8 10 16 15 8-5 16-10 16-15 0-7-10-10-16-3z" fill="#F6E8D8" opacity=".95"/>
+
+  <!-- Granos decorativos -->
+  <g fill="#8A5A44">
+    <ellipse cx="86" cy="296" rx="12" ry="8" transform="rotate(-30 86 296)"/>
+    <path d="M78 302c6-6 10-6 16-12" stroke="#F6EFEA" stroke-width="2" fill="none"/>
+    <ellipse cx="340" cy="320" rx="12" ry="8" transform="rotate(25 340 320)"/>
+    <path d="M333 316c6 4 10 6 15 8" stroke="#F6EFEA" stroke-width="2" fill="none"/>
+  </g>
+
+  <style>
+    .vapor { animation: vapor 3.4s ease-in-out infinite; transform-origin: center bottom; }
+    .v2 { animation-delay: .6s } .v3 { animation-delay: 1.2s }
+    @keyframes vapor { 0%,100% { transform: translateY(0); opacity:.7 } 50% { transform: translateY(-8px); opacity:.25 } }
+    @media (prefers-reduced-motion: reduce) { .vapor { animation: none } }
+  </style>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" role="img" aria-label="Ilustración de pan y una taza pequeña de café">
+  <defs>
+    <linearGradient id="pan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E7B98A"/>
+      <stop offset="1" stop-color="#C98B5B"/>
+    </linearGradient>
+    <linearGradient id="concha" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0DEDC"/>
+      <stop offset="1" stop-color="#E0B5B1"/>
+    </linearGradient>
+    <linearGradient id="fondo2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF8F3"/>
+      <stop offset="1" stop-color="#F0DEDC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="420" rx="36" fill="url(#fondo2)"/>
+  <circle cx="400" cy="80" r="70" fill="#E6C5C1" opacity=".45"/>
+  <circle cx="70" cy="360" r="46" fill="#E6C5C1" opacity=".4"/>
+
+  <!-- Tabla / mesa -->
+  <ellipse cx="240" cy="330" rx="200" ry="28" fill="#D9A9A5" opacity=".4"/>
+  <rect x="60" y="300" width="360" height="26" rx="13" fill="#D9B89C"/>
+  <rect x="60" y="300" width="360" height="10" rx="5" fill="#E8CCB2"/>
+
+  <!-- Concha (pan dulce) -->
+  <g transform="translate(150 250)">
+    <ellipse cx="0" cy="40" rx="96" ry="18" fill="#C98B5B" opacity=".35"/>
+    <path d="M-96 40c0-62 42-92 96-92s96 30 96 92z" fill="url(#pan)"/>
+    <path d="M-88 36c0-56 38-82 88-82s88 26 88 82z" fill="url(#concha)"/>
+    <g fill="none" stroke="#CC928E" stroke-width="4" stroke-linecap="round">
+      <path d="M-70 36c6-40 30-62 70-70"/>
+      <path d="M-42 36c4-30 20-50 42-62"/>
+      <path d="M-12 36c2-26 8-44 12-56"/>
+      <path d="M16 36c-2-26-8-44-12-56"/>
+      <path d="M44 36c-4-30-20-50-44-62"/>
+      <path d="M72 36c-6-40-30-62-72-70"/>
+    </g>
+  </g>
+
+  <!-- Baguette / bolillo -->
+  <g transform="translate(330 262) rotate(-18)">
+    <ellipse cx="0" cy="0" rx="86" ry="30" fill="url(#pan)"/>
+    <ellipse cx="0" cy="-6" rx="78" ry="20" fill="#EDC9A3" opacity=".7"/>
+    <g fill="none" stroke="#A96F43" stroke-width="3.5" stroke-linecap="round">
+      <path d="M-46 -8c6 6 10 12 10 18"/>
+      <path d="M-16 -12c6 6 10 12 10 18"/>
+      <path d="M14 -12c6 6 10 12 10 18"/>
+      <path d="M42 -8c6 6 10 12 10 18"/>
+    </g>
+  </g>
+
+  <!-- Taza pequeña -->
+  <g transform="translate(300 160)">
+    <path d="M60 10c14-1 24 8 24 20s-10 21-24 20" fill="none" stroke="#CC928E" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-40 0h100v36c0 24-22 38-50 38S-40 60-40 36z" fill="#FFFFFF" stroke="#CC928E" stroke-width="2"/>
+    <ellipse cx="10" cy="0" rx="50" ry="10" fill="#FFFFFF" stroke="#CC928E" stroke-width="2"/>
+    <ellipse cx="10" cy="1" rx="42" ry="7" fill="#6B4432"/>
+    <path d="M-36 36h92" stroke="#E6C5C1" stroke-width="7"/>
+    <g fill="none" stroke="#B9736F" stroke-width="3" stroke-linecap="round" opacity=".6" class="vapor">
+      <path d="M-6 -30c-6-10 6-16-2-28"/>
+      <path d="M22 -34c-6-10 6-16-2-28"/>
+    </g>
+  </g>
+
+  <!-- Granos -->
+  <g fill="#6B4432">
+    <ellipse cx="60" cy="280" rx="11" ry="7" transform="rotate(-25 60 280)"/>
+    <ellipse cx="420" cy="330" rx="11" ry="7" transform="rotate(30 420 330)"/>
+  </g>
+
+  <style>
+    .vapor { animation: vapor2 3.6s ease-in-out infinite }
+    @keyframes vapor2 { 0%,100% { transform: translateY(0); opacity:.6 } 50% { transform: translateY(-6px); opacity:.2 } }
+    @media (prefers-reduced-motion: reduce) { .vapor { animation: none } }
+  </style>
+</svg>

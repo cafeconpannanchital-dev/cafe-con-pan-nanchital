@@ -1,0 +1,15 @@
+{
+  "name": "Café con Pan Nanchital",
+  "short_name": "Café con Pan",
+  "description": "Cafetería en Nanchital, Veracruz. Un buen café siempre merece una buena compañía.",
+  "lang": "es-MX",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5EBEA",
+  "theme_color": "#F5EBEA",
+  "icons": [
+    { "src": "assets/icons/favicon-64.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "assets/icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/img/logo.png", "sizes": "474x474", "type": "image/png" }
+  ]
+}
